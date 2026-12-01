@@ -64,7 +64,7 @@ py-serializable==2.1.0
 pycparser==3.0
 pyinstaller-hooks-contrib==2026.7
 pyinstaller==6.22.3
-pyparsing==3.3.2
+pyparsing==3.3.3
 pytest==9.1.1
 regex==2026.9.10
 requests==2.34.2
